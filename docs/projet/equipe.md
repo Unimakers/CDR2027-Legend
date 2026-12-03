@@ -18,7 +18,7 @@ L’équipe **Unimakers – Légend** est une équipe composite regroupant des �
 | Oscar GRIVELET | Mécanique et éléctronique robot principal | 3ième participation | I3 FISA |
 | Quentin JOLY | Éléctronique PAMI et code commun | 3ième participation | I5 FISA |
 | Amine LASFER | Mécanique PAMI et robot principal | 3ième participation | I5 FISA |
-| Owen LE BLANC | Mécanique robot principal | 3ième participation | I2 FISE |
+| Owen LE BLANC | Mécanique robot principal | 2ième participation | I2 FISE |
 
 ## Nous suivre
 

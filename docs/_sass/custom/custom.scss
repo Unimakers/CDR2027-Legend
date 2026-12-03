@@ -317,6 +317,23 @@
   }
 }
 
+// Lecteur KiCad interactif
+.kicad-player {
+  width: 100%;
+  height: 70vh;
+  min-height: 500px;
+  margin: $sp-4 0 $sp-6;
+  overflow: hidden;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+}
+
+.kicad-player kicanvas-embed {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 // Lecteur PDF intégré (pages de documentation)
 .pdf-viewer {
   display: block;
