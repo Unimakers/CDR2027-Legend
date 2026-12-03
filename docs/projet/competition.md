@@ -15,7 +15,7 @@ has_children: true
 ## La Coupe de France de Robotique
 
 - **Défi ludique, scientifique et technique de robotique amateur**, organisé par **Planète Sciences** et **Oryon**.
-- Ouvert aux équipes de jeunes (18-30 ans) réunies en club, entre amis ou dans un cadre scolaire. Un encadrant peut accompagner l'équipe, mais la conception et la fabrication doivent venir des membres.
+- La catégorie sénior est ouverte aux équipes de jeunes (18-30 ans) réunies en club, entre amis ou dans un cadre scolaire. Un encadrant peut accompagner l'équipe, mais la conception et la fabrication doivent venir des membres.
 - Le défi : concevoir un **robot autonome** qui joue des matchs contre une autre équipe, sur une table dont le thème change chaque année.
 - Site officiel : [coupederobotique.fr](https://www.coupederobotique.fr/)
 
