@@ -76,28 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "courtyards_overlap|125155000|106780000|0c8910a9-c755-43e9-bc17-ee021455dd2a|f7a660ab-9410-4b5a-8611-878727323c33",
-          ""
-        ],
-        [
-          "courtyards_overlap|125155000|82906250|a037c9c0-fb30-4dfc-ac8a-454247ddba72|df65425b-d4d7-4f94-a25d-60f6e2ac8f3c",
-          ""
-        ],
-        [
-          "courtyards_overlap|59647500|82943664|2ca34776-1059-4639-910e-8bedfae0c3f7|2fdc478b-ebb1-4721-803d-859a51ad600c",
-          ""
-        ],
-        [
-          "courtyards_overlap|59675000|106873664|880194b1-466b-409e-b419-3cd82265984a|d045abb5-5cf2-4ee1-9cff-2b919f36b701",
-          ""
-        ],
-        [
-          "diff_pair_gap_out_of_range|61470000|172570590|2a369ed5-e7f3-44fc-a120-66e031ad6828|e75c7cbe-880a-46ce-9f43-5fbe8015df98",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },

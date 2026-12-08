@@ -2541,7 +2541,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63b5515a-ad64-4546-a871-e403dd19b1f1")
-		(property "Reference" "U11"
+		(property "Reference" "U7"
 			(at 88.9 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2767,7 +2767,7 @@
 		(instances
 			(project "head V2"
 				(path "/b0306bf7-4fe9-406b-bc9c-1a8a198c5765/e3c46b78-8586-4d53-824b-a513dc83397a"
-					(reference "U11")
+					(reference "U7")
 					(unit 1)
 				)
 			)
