@@ -1,0 +1,10 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Yosh's lib") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/Yosh's lib/Yosh's lib.pretty") (options "") (descr ""))
+	(lib (name "TMC2209_SILENTSTEPSTICK") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/TMC2209_SILENTSTEPSTICK") (options "") (descr ""))
+	(lib (name "bob 12009") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/bob 12009") (options "") (descr ""))
+	(lib (name "rz7889") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/rz7889") (options "") (descr ""))
+	(lib (name "sn74lvc2g241dcur") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/sn74lvc2g241dcur") (options "") (descr ""))
+	(lib (name "ten50 2411") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/ten50 2411") (options "") (descr ""))
+	(lib (name "ten50 2412") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/ten50 2412") (options "") (descr ""))
+)

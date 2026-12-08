@@ -8,7 +8,7 @@ Dépôt de l'équipe **Unimakers** (MakerSpace Amiens) pour la **Coupe de France
 |:--|:--|:--|
 | `fw/` | Firmware PAMI ESP32-S3 (PlatformIO, Arduino) + `fw-luckfox/` (Python, Linux) | `firmware-pami` |
 | `ecad/pcb-pami-v1/`, `ecad/pcb-pami-v2/` | Cartes PAMI V1 (en service) et V2 (en conception) sous KiCad | `electronique-pami` |
-| `ecad/robot principal/` | Carte du robot principal sous KiCad (`head V1`) | `electronique-robot-principal` |
+| `ecad/robot principal/` | Carte du robot principal sous KiCad (`head V1`, `head V2` copie indépendante) | `electronique-robot-principal` |
 | `mcad/` | Exports seulement (STL de l'actionneur du robot principal) : la CAO est sur Onshape (lien dans `docs/index.md`) | `conception-3d` |
 | `docs/` | Site Jekyll « Just the Docs », publié sur GitHub Pages | `site-doc` |
 | `docs/journaux/` | Journaux de bord (PAMI, robot principal) | `journaux` |

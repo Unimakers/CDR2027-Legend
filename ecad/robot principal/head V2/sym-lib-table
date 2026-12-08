@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Yosh's lib") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/Yosh's lib/Yosh's lib.kicad_sym") (options "") (descr ""))
+	(lib (name "TMC2209_SILENTSTEPSTICK") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/TMC2209_SILENTSTEPSTICK/TMC2209_SILENTSTEPSTICK.kicad_sym") (options "") (descr ""))
+	(lib (name "BOB-12009") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/bob 12009/BOB-12009.kicad_sym") (options "") (descr ""))
+	(lib (name "SN74LVC2G241DCUR") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/sn74lvc2g241dcur/SN74LVC2G241DCUR.kicad_sym") (options "") (descr ""))
+	(lib (name "RZ7889") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/rz7889/RZ7889.kicad_sym") (options "") (descr ""))
+	(lib (name "TEN_50-2411") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/ten50 2411/TEN_50-2411.kicad_sym") (options "") (descr ""))
+	(lib (name "TEN_50-2412") (type "KiCad") (uri "${KIPRJMOD}/../librairies 2k27/ten50 2412/TEN_50-2412.kicad_sym") (options "") (descr ""))
+)

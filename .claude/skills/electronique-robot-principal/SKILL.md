@@ -7,6 +7,8 @@ description: Carte électronique du robot principal (KiCad, ecad/robot principal
 
 Projet KiCad : `ecad/robot principal/head V1/head V1.kicad_pro`. Schéma commencé le 2026-11-07, 8 feuilles au 2026-11-12, routage du PCB commencé le 2026-11-16 (`head V1.kicad_pcb`, ne pas lire en entier). Logs : `docs/journaux/robot-principal/logs/2026-11-07-01-*` et `2026-11-12-01-*`.
 
+**head V2** (2026-12-08) : `ecad/robot principal/head V2/`, copie indépendante de V1 (schémas + PCB du 2026-12-08, projet renommé « head V2 »). Ce skill décrit V1 ; V2 en part et évolue séparément.
+
 ## Lire le schéma sans l'ouvrir
 
 `*.kicad_sch` font des milliers de lignes : ne pas les lire. KiCad 10 est installé (`C:/Program Files/KiCad/10.0/bin/kicad-cli.exe`) :
@@ -14,13 +16,14 @@ Projet KiCad : `ecad/robot principal/head V1/head V1.kicad_pro`. Schéma commenc
 - netlist (broche → net, valeurs) : `kicad-cli sch export netlist -o <scratchpad>/head.net "ecad/robot principal/head V1/head V1.kicad_sch"` ;
 - images des feuilles : `kicad-cli sch export svg` ou `pdf`.
 
-Librairies du projet : `ecad/robot principal/librairies 2k27/`.
+Librairies du projet : `ecad/robot principal/librairies 2k27/`, partagées par V1 et V2. V1 les charge via les tables globales de KiCad (chemins absolus du PC d'Oscar) ; V2 a ses propres `sym-lib-table` et `fp-lib-table` en `${KIPRJMOD}/../librairies 2k27/...` et s'ouvre sur n'importe quel PC. Les 3D `RZ7889.stp`, `SN74LVC2G241DCUR.stp` et `TEN_50-2411.stp` sont référencés mais absents du dépôt.
 
 ## Décisions
 
 - 2026-11-07 : carte custom (même logique que la carte PAMI, skill `electronique-pami`), ESP32-S3-WROOM-1, 4 × TMC2209 SilentStepStick, Luckfox Pico Mini B, lidar LD06 sans pilotage de vitesse (d'après la note, mais un net PWM-lidar existe), codeurs AMT102-V sans index.
 - 2026-11-12 : ESP32 version sans PSRAM, deux bus I2C, deux connecteurs LD06 (Luckfox ou ESP32), Dynamixel sur l'UART0, empreinte EZ2209 en alternative au TMC2209 pour chaque moteur (U4, U6, U8, U10, valeur vide dans KiCad).
 - 2026-11-19 (revue du schéma) : ESP32-S3-WROOM-1U (antenne U.FL) ; programmation toujours avec la batterie branchée (l'USB seul n'alimente pas le 3,3 V, qui vient de `24VD`) ; U17 et U19 jamais montés ensemble (U17 remplace U19 si le 5 A manque pour les servos) ; ajout du découplage des PCA9685 (C27 à C30), des condensateurs d'entrée des TSR sur `24VD` (C39, C40, C41) et de RN1 à RN4 (220 Ω) en série sur les sorties servo ; électrolytiques passés en symbole polarisé. Le schéma a été réannoté (numéros des C décalés).
+- 2026-12-08 (head V2, feuille `driver`) : convention des champs des condensateurs, posée sur C4 et appliquée à C4–C15. Référence en 0,508 mm à (+0,508 ; −1,27) du symbole, valeur en 0,762 mm à (+0,508 ; +1,524), texte aligné à gauche. La tension va dans un champ `voltage` (0,762 mm, à (+1,778 ; +2,794)), pas dans la valeur : `220uF` + `35V` pour C4, `100uF` + `35V` pour C7, C10 et C13. Les 100 nF n'ont pas de champ `voltage`.
 
 ## Feuilles
 
