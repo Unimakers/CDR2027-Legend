@@ -4767,6 +4767,25 @@
 		(dnp no)
 		(polyline
 			(pts
+				(xy 111.76 100.33) (xy 118.11 100.33) (xy 118.11 120.65) (xy 111.76 120.65)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "08e3f4af-a841-416c-b0d0-9e2758639724")
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
 				(xy 158.115 137.16) (xy 158.115 142.24) (xy 159.385 142.24) (xy 159.385 137.16)
 			)
 			(stroke
@@ -4782,6 +4801,40 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
+		(at 113.03 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fd17264-d348-4b18-b783-a2a850ae8e89")
+		(property "Classe d'Equipot" "Step/Dir"
+			(at 110.744 98.806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -39.37 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
 		(at 154.94 95.25 270)
 		(effects
 			(font
@@ -4790,7 +4843,7 @@
 			(justify right bottom)
 		)
 		(uuid "68bb042c-fdd5-4855-92d6-9eaecd8e762d")
-		(property "Netclass" "Com"
+		(property "Classe d'Equipot" "Com"
 			(at 160.782 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,7 +4877,7 @@
 			(justify left bottom)
 		)
 		(uuid "af7c3374-b761-491c-a026-57bc4d0cfb5a")
-		(property "Netclass" "Com"
+		(property "Classe d'Equipot" "Com"
 			(at 158.75 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -9307,7 +9360,7 @@
 			)
 		)
 		(pin "A_L" output
-			(at 172.72 124.46 90)
+			(at 165.1 124.46 90)
 			(uuid "a5aa8016-6da9-4b86-ac82-8343793d5eb4")
 			(effects
 				(font
@@ -9317,7 +9370,7 @@
 			)
 		)
 		(pin "A_R" output
-			(at 167.64 124.46 90)
+			(at 170.18 124.46 90)
 			(uuid "8e498cad-7c0e-48ff-ab2b-e52c155d2205")
 			(effects
 				(font
@@ -9327,7 +9380,7 @@
 			)
 		)
 		(pin "B_L" output
-			(at 170.18 124.46 90)
+			(at 167.64 124.46 90)
 			(uuid "c97b5413-01d8-4bb3-9044-2744136a60ab")
 			(effects
 				(font
@@ -9337,7 +9390,7 @@
 			)
 		)
 		(pin "B_R" output
-			(at 165.1 124.46 90)
+			(at 172.72 124.46 90)
 			(uuid "4b38a333-f9b8-4026-9195-ff876f84cf96")
 			(effects
 				(font

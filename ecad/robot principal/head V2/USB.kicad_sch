@@ -2127,6 +2127,7 @@
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 92.71 57.15 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2134,10 +2135,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bc999eda-0735-4c02-a2df-bc60de7b8877")
 		(property "Reference" "U2"
-			(at 94.3611 49.53 0)
+			(at 91.0589 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2148,7 +2148,7 @@
 			)
 		)
 		(property "Value" "USBLC6-2SC6"
-			(at 94.3611 52.07 0)
+			(at 91.0589 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2159,7 +2159,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 93.98 63.5 0)
+			(at 91.44 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2172,7 +2172,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 93.98 65.405 0)
+			(at 91.44 65.405 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

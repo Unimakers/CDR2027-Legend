@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.4,
-          "width": 1.15
+          "height": 0.9,
+          "width": 1.5
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.125,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -146,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.16,
+        "min_clearance": 0.1,
         "min_connection": 0.2,
         "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
@@ -159,7 +159,7 @@
         "min_text_height": 0.1,
         "min_text_thickness": 0.01,
         "min_through_hole_diameter": 0.508,
-        "min_track_width": 0.16,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.15,
         "min_via_diameter": 0.0,
         "solder_mask_to_copper_clearance": 0.0,
@@ -170,7 +170,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -178,7 +178,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +189,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +200,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 1,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -220,7 +217,11 @@
         0.25,
         0.5,
         0.7,
-        1.0
+        1.0,
+        1.5,
+        2.0,
+        3.0,
+        4.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -272,6 +273,10 @@
         {
           "diameter": 0.6,
           "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
         },
         {
           "diameter": 3.0,
@@ -701,6 +706,7 @@
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
       "isolated_pin_label": "warning",
@@ -770,37 +776,70 @@
         "diff_pair_width": 0.27,
         "name": "Com",
         "pcb_color": "rgb(0, 0, 255)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgb(0, 0, 255)",
         "tuning_profile": ""
       },
       {
         "name": "GND",
         "pcb_color": "rgb(0, 255, 0)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgb(150, 150, 150)",
         "tuning_profile": ""
       },
       {
         "name": "I2C",
         "pcb_color": "rgb(255, 0, 255)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(255, 0, 255)",
         "tuning_profile": ""
       },
       {
         "name": "Puissances",
         "pcb_color": "rgb(255, 0, 0)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgb(255, 0, 0)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Step/Dir",
+        "pcb_color": "rgb(22, 158, 145)",
+        "priority": 0,
+        "schematic_color": "rgb(9, 148, 137)",
         "tuning_profile": ""
       }
     ],
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": {
+      "+12V2": "rgb(5, 0, 255)"
+    },
     "netclass_assignments": {
+      "/Driver/DIR 1": [
+        "Step/Dir"
+      ],
+      "/Driver/DIR 2": [
+        "Step/Dir"
+      ],
+      "/Driver/DIR 3": [
+        "Step/Dir"
+      ],
+      "/Driver/DIR 4": [
+        "Step/Dir"
+      ],
+      "/Driver/STEP 1": [
+        "Step/Dir"
+      ],
+      "/Driver/STEP 2": [
+        "Step/Dir"
+      ],
+      "/Driver/STEP 3": [
+        "Step/Dir"
+      ],
+      "/Driver/STEP 4": [
+        "Step/Dir"
+      ],
       "/MPU and co/UART3_RX-": [
         "Com"
       ],
@@ -847,11 +886,14 @@
   },
   "pcbnew": {
     "last_paths": {
+      "gencad": "",
       "idf": "",
       "netlist": "",
       "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
       "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -974,9 +1016,17 @@
     "meta": {
       "version": 1
     },
+    "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
@@ -986,8 +1036,12 @@
         "uuid": "b0306bf7-4fe9-406b-bc9c-1a8a198c5765"
       }
     ],
-    "used_designators": "#PWR1-32,#PWR42-45,#PWR102,#PWR104,#PWR141,#PWR143-144,#PWR148,#PWR157,Bat1,C1-71,D1-23,F1,H1-4,IC1-10,J1-36,JP1-8,K1,PS1,Q1-8,R1-60,RN1-4,SW1-8,U1-22",
-    "variants": []
+    "used_designators": "",
+    "variants": [
+      {
+        "name": "test2"
+      }
+    ]
   },
   "sheets": [
     [

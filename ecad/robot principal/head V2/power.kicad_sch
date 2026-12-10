@@ -6931,11 +6931,11 @@
 		(at 205.74 100.33 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4c9988e6-80b3-4a1d-bb9b-c9e97d37b916")
 		(property "Reference" "C49"
@@ -7175,11 +7175,11 @@
 		(at 248.92 100.33 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "67a2bf1c-8eb1-447f-a473-568b363aca1e")
 		(property "Reference" "C55"
@@ -7275,7 +7275,7 @@
 			)
 		)
 		(property "Value" "2.2K"
-			(at 270.51 54.356 90)
+			(at 270.51 54.102 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7420,11 +7420,11 @@
 		(at 195.58 71.12 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6f25c7b6-1c97-4895-8a12-2b2363a8e743")
 		(property "Reference" "C47"
@@ -7602,7 +7602,7 @@
 			)
 		)
 		(property "Value" "2.2K"
-			(at 267.97 54.356 90)
+			(at 268.224 51.562 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8122,7 +8122,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 273.05 54.356 90)
+			(at 273.05 53.848 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8617,11 +8617,11 @@
 		(at 238.76 71.12 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "bd8ad786-6e52-442a-b335-f3dd966aa61f")
 		(property "Reference" "C53"
