@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.9,
-          "width": 1.5
+          "height": 1.4,
+          "width": 1.2
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.25,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -62,7 +62,7 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.125,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.125,
           "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
@@ -76,7 +76,92 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|17630000|166102500|325ad5e5-127e-49df-a2d7-29efa8630f05|9b1db826-9729-4256-857f-35100c5dc6a6",
+          ""
+        ],
+        [
+          "courtyards_overlap|20025000|166125000|446e1053-b1ef-4aee-9775-76f62ec77171|9b1db826-9729-4256-857f-35100c5dc6a6",
+          ""
+        ],
+        [
+          "courtyards_overlap|22525000|166125000|9b1db826-9729-4256-857f-35100c5dc6a6|a00e6b5f-4281-4cd1-a3be-4f54088648ad",
+          ""
+        ],
+        [
+          "courtyards_overlap|44200000|104225000|4c765232-3f73-4539-a852-1d4bd20f522e|903f234b-993e-425e-b153-d87578a5768a",
+          ""
+        ],
+        [
+          "courtyards_overlap|44200000|89025000|4c765232-3f73-4539-a852-1d4bd20f522e|bcd61915-c829-450b-b8d7-e525160d8f70",
+          ""
+        ],
+        [
+          "courtyards_overlap|44695000|111735000|575b48bc-fef3-47c3-b6af-efdc3ece8103|eca7f835-4724-44ad-9fd1-ddc787604b61",
+          ""
+        ],
+        [
+          "courtyards_overlap|44695000|126935000|311841fa-bb77-4ca8-90e6-9ab852860cf2|eca7f835-4724-44ad-9fd1-ddc787604b61",
+          ""
+        ],
+        [
+          "courtyards_overlap|50355000|106455000|4c765232-3f73-4539-a852-1d4bd20f522e|78fc3d12-fc3e-4ff2-ad2a-adb0b7b3d584",
+          ""
+        ],
+        [
+          "courtyards_overlap|50705000|101066409|4c765232-3f73-4539-a852-1d4bd20f522e|af6f782e-759e-491d-bc66-b01bb73e92ed",
+          ""
+        ],
+        [
+          "courtyards_overlap|50824909|123955000|2f0ccb5c-8d08-46f6-bacc-f304e9623cdb|eca7f835-4724-44ad-9fd1-ddc787604b61",
+          ""
+        ],
+        [
+          "courtyards_overlap|52579631|103566409|4c765232-3f73-4539-a852-1d4bd20f522e|ffa73c87-ee79-47e4-a725-c674616dfbe7",
+          ""
+        ],
+        [
+          "courtyards_overlap|52714625|126455000|e4cf0c7b-bb62-4708-a158-5d6f5f4bb60a|eca7f835-4724-44ad-9fd1-ddc787604b61",
+          ""
+        ],
+        [
+          "courtyards_overlap|76755000|88655000|ce91bf2f-8971-4a66-b67a-2b341df7577d|fb2b86f5-75ed-4eaf-b008-ccb136ec23fd",
+          ""
+        ],
+        [
+          "courtyards_overlap|76905000|113655000|37cd60d3-d2bb-40a2-87ae-fe8f344a5afb|6545359b-b1cd-4b32-a0cf-91de6efdac80",
+          ""
+        ],
+        [
+          "courtyards_overlap|76955000|90905000|bd8263a0-c659-4433-950b-acdd78dcb881|ce91bf2f-8971-4a66-b67a-2b341df7577d",
+          ""
+        ],
+        [
+          "courtyards_overlap|78148758|93405000|aecbc061-b96e-485f-bcf0-bb490ebde783|ce91bf2f-8971-4a66-b67a-2b341df7577d",
+          ""
+        ],
+        [
+          "courtyards_overlap|78178993|116155000|6545359b-b1cd-4b32-a0cf-91de6efdac80|7a63bedd-6d3f-4c24-af9a-3878dafa141a",
+          ""
+        ],
+        [
+          "courtyards_overlap|84555000|111735000|6545359b-b1cd-4b32-a0cf-91de6efdac80|e32a66fb-a023-4c75-931c-5bc49e71630e",
+          ""
+        ],
+        [
+          "courtyards_overlap|84555000|89025000|5c10f71b-87ab-4e27-9452-ef71aebccffc|ce91bf2f-8971-4a66-b67a-2b341df7577d",
+          ""
+        ],
+        [
+          "courtyards_overlap|86327451|104225000|c79d4e2e-6f9d-4762-b795-cd252e7e628a|ce91bf2f-8971-4a66-b67a-2b341df7577d",
+          ""
+        ],
+        [
+          "courtyards_overlap|86327451|126935000|6545359b-b1cd-4b32-a0cf-91de6efdac80|e2b9b808-ea5d-41ff-bcb2-83e321519ac3",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -815,9 +900,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {
-      "+12V2": "rgb(5, 0, 255)"
-    },
+    "net_colors": {},
     "netclass_assignments": {
       "/Driver/DIR 1": [
         "Step/Dir"
