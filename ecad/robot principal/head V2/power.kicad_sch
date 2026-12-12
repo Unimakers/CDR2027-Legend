@@ -5340,7 +5340,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 128.27 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -7367,7 +7367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_KK-254_AE-6410-02A_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 128.27 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7602,7 +7602,7 @@
 			)
 		)
 		(property "Value" "2.2K"
-			(at 268.224 51.562 90)
+			(at 267.97 54.102 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

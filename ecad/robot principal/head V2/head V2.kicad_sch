@@ -2961,16 +2961,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 153.67) (xy 128.27 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a4aa873-8930-4cc5-98d8-9e9abd706322")
-	)
-	(wire
-		(pts
 			(xy 76.2 78.74) (xy 76.2 86.36)
 		)
 		(stroke
@@ -3228,16 +3218,6 @@
 			(type default)
 		)
 		(uuid "5bf7ed0b-b54c-4477-8d89-9a0384d86050")
-	)
-	(wire
-		(pts
-			(xy 184.15 110.49) (xy 184.15 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cb38f53-9a5a-436f-a654-c252a720d395")
 	)
 	(wire
 		(pts
@@ -3921,16 +3901,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 111.76) (xy 194.31 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd66639c-fc7a-4cc8-ac8c-a50b275a2781")
-	)
-	(wire
-		(pts
 			(xy 176.53 74.93) (xy 176.53 78.74)
 		)
 		(stroke
@@ -4333,30 +4303,6 @@
 			)
 		)
 	)
-	(global_label "OE"
-		(shape input)
-		(at 128.27 153.67 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "317c40bb-f24a-4ec2-8305-76abb2e7c656")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.7347 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "SDA2"
 		(shape input)
 		(at 113.03 133.35 180)
@@ -4546,30 +4492,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "OE"
-		(shape input)
-		(at 194.31 111.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a065ff7a-3ceb-4cb8-9484-b0af9ddca0f3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.7747 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -8633,7 +8555,7 @@
 			)
 		)
 		(pin "DIR 1" input
-			(at 109.22 104.14 0)
+			(at 109.22 106.68 0)
 			(uuid "ff9ca3ac-5cb7-406b-a91e-22fd291259a2")
 			(effects
 				(font
@@ -8643,7 +8565,7 @@
 			)
 		)
 		(pin "DIR 2" input
-			(at 109.22 109.22 0)
+			(at 109.22 101.6 0)
 			(uuid "d84af879-2788-4a72-bf21-8060b4f82028")
 			(effects
 				(font
@@ -8653,7 +8575,7 @@
 			)
 		)
 		(pin "DIR 3" input
-			(at 109.22 114.3 0)
+			(at 109.22 119.38 0)
 			(uuid "667ee307-e024-4976-9877-7fb4ae52aa5a")
 			(effects
 				(font
@@ -8663,7 +8585,7 @@
 			)
 		)
 		(pin "DIR 4" input
-			(at 109.22 119.38 0)
+			(at 109.22 114.3 0)
 			(uuid "a306697b-b5a1-47d1-92c0-d99288e90f07")
 			(effects
 				(font
@@ -8703,7 +8625,7 @@
 			)
 		)
 		(pin "STEP 1" input
-			(at 109.22 101.6 0)
+			(at 109.22 109.22 0)
 			(uuid "6c2b9114-63c6-4eed-a569-ee5514cdab93")
 			(effects
 				(font
@@ -8713,7 +8635,7 @@
 			)
 		)
 		(pin "STEP 2" input
-			(at 109.22 106.68 0)
+			(at 109.22 104.14 0)
 			(uuid "0a018cff-8d19-4851-ad75-c2aecb5c4a0d")
 			(effects
 				(font
@@ -8723,7 +8645,7 @@
 			)
 		)
 		(pin "STEP 3" input
-			(at 109.22 111.76 0)
+			(at 109.22 116.84 0)
 			(uuid "35a3ea89-3b89-485c-b516-06623d6efcf3")
 			(effects
 				(font
@@ -8733,7 +8655,7 @@
 			)
 		)
 		(pin "STEP 4" input
-			(at 109.22 116.84 0)
+			(at 109.22 111.76 0)
 			(uuid "7861d125-d8f0-4744-8e7a-af89c9fa11d1")
 			(effects
 				(font
@@ -8887,16 +8809,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "OE" input
-			(at 184.15 110.49 270)
-			(uuid "08e5494c-d10f-43e9-b997-f1859f821c3e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(instances
@@ -9174,16 +9086,6 @@
 				(justify right)
 			)
 		)
-		(pin "OE" input
-			(at 127 153.67 0)
-			(uuid "e0d04d54-1b9d-46e7-81a1-60d4fb743de6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "5VP2" input
 			(at 105.41 146.05 180)
 			(uuid "ddfb9c9a-72fd-4d2f-9cdc-6a4c1e9e3878")
@@ -9360,7 +9262,7 @@
 			)
 		)
 		(pin "A_L" output
-			(at 165.1 124.46 90)
+			(at 172.72 124.46 90)
 			(uuid "a5aa8016-6da9-4b86-ac82-8343793d5eb4")
 			(effects
 				(font
@@ -9370,7 +9272,7 @@
 			)
 		)
 		(pin "A_R" output
-			(at 170.18 124.46 90)
+			(at 167.64 124.46 90)
 			(uuid "8e498cad-7c0e-48ff-ab2b-e52c155d2205")
 			(effects
 				(font
@@ -9380,7 +9282,7 @@
 			)
 		)
 		(pin "B_L" output
-			(at 167.64 124.46 90)
+			(at 170.18 124.46 90)
 			(uuid "c97b5413-01d8-4bb3-9044-2744136a60ab")
 			(effects
 				(font
@@ -9390,7 +9292,7 @@
 			)
 		)
 		(pin "B_R" output
-			(at 172.72 124.46 90)
+			(at 165.1 124.46 90)
 			(uuid "4b38a333-f9b8-4026-9195-ff876f84cf96")
 			(effects
 				(font
