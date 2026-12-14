@@ -4731,7 +4731,7 @@
 			(justify left bottom)
 		)
 		(uuid "2fd17264-d348-4b18-b783-a2a850ae8e89")
-		(property "Classe d'Equipot" "Step/Dir"
+		(property "Netclass" "Step/Dir"
 			(at 110.744 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4765,7 +4765,7 @@
 			(justify right bottom)
 		)
 		(uuid "68bb042c-fdd5-4855-92d6-9eaecd8e762d")
-		(property "Classe d'Equipot" "Com"
+		(property "Netclass" "Com"
 			(at 160.782 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4799,7 +4799,7 @@
 			(justify left bottom)
 		)
 		(uuid "af7c3374-b761-491c-a026-57bc4d0cfb5a")
-		(property "Classe d'Equipot" "Com"
+		(property "Netclass" "Com"
 			(at 158.75 133.35 90)
 			(hide yes)
 			(show_name no)
