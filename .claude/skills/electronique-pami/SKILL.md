@@ -114,6 +114,7 @@ Relevé du 2026-11-18. Les GPIO ont changé par rapport à la v1 : le firmware d
 **Rien n'est testé** : la carte n'est pas fabriquée.
 
 - Schéma complet : alimentation, ESP32 (tous les signaux reliés à un GPIO), USB-C, 2 TMC2209, driver DC, servos, ToF, MPU, écran, NeoPixel, mesure de tension. Aucun écart de net schéma/PCB.
+- **Version finale (VF) avec buck intégré** (2026-12-30) : 557 pistes, 278 vias, 0 non connecté au DRC. Reste au DRC : 2 vias GND à 0,19 mm du trou de H3 (min 0,25), trous de 0,2 mm sous l'ESP32 U6 (min 0,3), chevauchements de courtyard. Le détail ci-dessous date du premier routage.
 - **PCB routé** (commit `def6408`) : contour 60 × 50 mm (30,25)-(90,75), coins R3,5 ; 539 pistes (352 F.Cu, 187 B.Cu), 246 vias (186 sur GND), 5 zones (GND F.Cu et B.Cu, VCC_12V, VCC_5V_BUCK, VCC_5V_USB). Seul J1 déborde (normal pour un USB-C).
 - Netclasses : Default 0,2 mm ; 12V 1,8 mm ; 5V 1,1 mm ; 5VUSB 0,6 mm ; 3.3V 0,3 mm ; DC MOTOR 0,7 mm ; NEMA 0,75 mm ; GND 0,6 mm ; signaux 0,2 mm. Règles : cuivre/bord 0,5 mm, via min 0,5 mm, trou min 0,3 mm. Vias posés : 0,6/0,3 mm.
 
