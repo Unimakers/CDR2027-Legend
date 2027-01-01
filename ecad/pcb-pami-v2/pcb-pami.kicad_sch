@@ -14577,7 +14577,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Modules:CP_D8.0mm_plie_haut"
+		(property "Footprint" "Modules:CP_D8.0mm_plie_bas"
 			(at 114.3 234.95 0)
 			(hide yes)
 			(show_name no)
