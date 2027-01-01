@@ -5,7 +5,7 @@ description: État actuel du projet CDR2027 (PAMI et robot principal) — ce qui
 
 # État du projet
 
-Dernière mise à jour : 2027-01-01 (carte PAMI V2 : buck discret remplacé par un module buck externe à souder sous la carte, routage terminé, ni fabriquée ni testée ; trous de vis symétriques et dégagés de C4/C6, module buck vérifié en vrai) ; 2026-12-30 (version avec buck intégré, commit `dd1e7ec`) ; 2026-11-19 (restructuration : `ecad/pcb-pami-v1|v2`, `fw/fw-pami-carte-v1|v2`, firmware V2 vide) ; 2026-11-18 (nouvelle carte PAMI routée, GPIO réaffectés ; 2026-11-17 : 2 couches, MCP23008 retiré) ; reste : 2026-11-03 (depuis le code `fw/`, le schéma KiCad et les journaux jusqu'au 2026-10-01).
+Dernière mise à jour : 2027-01-01 (carte PAMI V2 : buck discret remplacé par un module buck externe à souder sous la carte, routage terminé, ni fabriquée ni testée ; trous de vis symétriques et dégagés de C4/C6, module buck vérifié en vrai) ; 2026-12-30 (version avec buck intégré, commit `3713f43`) ; 2026-11-19 (restructuration : `ecad/pcb-pami-v1|v2`, `fw/fw-pami-carte-v1|v2`, firmware V2 vide) ; 2026-11-18 (nouvelle carte PAMI routée, GPIO réaffectés ; 2026-11-17 : 2 couches, MCP23008 retiré) ; reste : 2026-11-03 (depuis le code `fw/`, le schéma KiCad et les journaux jusqu'au 2026-10-01).
 Sources : `docs/journaux/pami/logs/`, tableau « Points ouverts » de `docs/journaux/pami/index.md`, code.
 
 ## Robot principal
