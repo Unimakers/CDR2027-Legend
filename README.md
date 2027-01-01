@@ -18,7 +18,7 @@ Nous préparons un **robot principal** et des **PAMI** (petits robots autonomes 
 
 ## Avancement
 
-- **PAMI** : carte V1 câblée et firmware fonctionnel (odométrie, stratégies en JSON, interface web, mise à jour sans fil). Carte V2 routée, pas encore fabriquée.
+- **PAMI** : carte V1 câblée et firmware fonctionnel (odométrie, stratégies en JSON, interface web, mise à jour sans fil). Carte V2 routée, avec un module buck à souder sous la carte, pas encore fabriquée.
 - **Robot principal** : carte électronique en cours sous KiCad, module encodeur testé, prototype de l'actionneur de levage des murs. Pas encore de code.
 
 Le détail, semaine par semaine, est dans les [journaux de bord](https://unimakers.fr/CDR2027-Legend/journaux/).
@@ -38,4 +38,4 @@ bundle exec jekyll serve
 
 ## Contribuer
 
-Les commits suivent le format `[TAG] Message`, avec les tags `[FW]`, `[DOC]`, `[ECAD]` et `[GLOBAL]`.
+Les commits suivent le format `[TAG] Message`, avec les tags `[FW]`, `[DOC]`, `[ECAD]` et `[GLOBAL]`. Ils ne mentionnent aucun outil ni assistant (pas de ligne `Co-Authored-By` ajoutée par une IA).

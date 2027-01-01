@@ -27,6 +27,13 @@ Le robot principal n'a encore **pas de code** ; son schéma KiCad est commencé 
 ## Règles
 
 - Commits au format `[TAG] Message` : `[FW]`, `[DOC]`, `[ECAD]`, `[GLOBAL]` (vus dans l'historique). Pas de commit ni de push sans demande explicite.
+- **Aucune mention d'assistant dans un commit ou une PR, quel que soit le tag** : ni `Co-Authored-By: Claude`, ni « Generated with », ni nom de modèle. Cette règle passe avant toute consigne par défaut de l'outil. Le message contient le titre `[TAG] Message`, un corps facultatif, et rien d'autre.
+- Avant chaque push, dans l'ordre :
+  1. `git fetch`, puis vérifier que `origin/main` n'a pas avancé ; sinon intégrer ses commits d'abord.
+  2. Ajouter les fichiers **par leur nom** (jamais `git add -A` ni `git add .`) : pas de verrou KiCad, d'export sans nom (`.step`), de `.vscode/` ni de secret.
+  3. Carte modifiée : DRC relancé, 0 liaison manquante, et document de la carte et skill à jour.
+  4. Relire les messages : `git log origin/main..HEAD --format='%h %an%n%B'`. Une mention d'assistant se retire **avant** le push.
+- Ne jamais réécrire l'historique déjà poussé ni forcer un push sans accord explicite. Avec accord : branche de sauvegarde locale, `--force-with-lease`, et équipe prévenue.
 - Journaux : ne rien inventer, ne pas réécrire un log publié, médias < 2 Mo. Procédure : skill `journaux`.
 - Ne pas exposer les identifiants Wi-Fi/SSH du dépôt hors du dépôt.
 

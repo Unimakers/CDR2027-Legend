@@ -48,9 +48,11 @@ Pas de code. Carte électronique : schéma KiCad commencé le 2026-11-07, 8 feui
 - Pont diviseur : le schéma indique 270 kΩ, mais une autre valeur est soudée (270 kΩ indisponible). C'est `R1`/`R2` dans `pamiboard.h` qui fait foi (200 kΩ / 33 kΩ, soit environ 0 à 23,3 V). La plage suit les résistances soudées : `Vmax = 3,3 V × (R1 + R2) / R2`.
 - **2 NEMA / 2 TMC2209 par PAMI.** Le moteur 3 du firmware (`stepper3`, GPIO 11/12) n'est pas câblé.
 
-## Nouvelle carte PAMI : tout sur l'ESP32, PCB routé (2026-11-18)
+## Nouvelle carte PAMI : tout sur l'ESP32, routée, pas fabriquée (2027-01-01)
 
 Le MCP23008 (U10) est supprimé (décision 2026-11-17) : tous les signaux vont directement sur des GPIO de l'ESP32. **Le firmware (`fw/`) est encore celui de l'ancienne carte** (il utilise `fw/fw-pami-carte-v1/lib/MCP23008`, pins `PAMI_MCP_*` de `pamiboard.h`, `mcp_setup_board()` appelée par `main.cpp:260`) et suivra quand la carte sera finie. Brochage complet : skill `electronique-pami`.
+
+**Fait le 2027-01-01** (commit `1f87e82`) : module buck à souder sous la carte à la place du buck AP63300, PCB entièrement routé, trois trous M3 symétriques, moteur DC N20. Reste : BOM, CAO du châssis, choix diode D3 ou fusible 3 A, fabrication, tests. Logs `2026-12-30-01` et `2027-01-01-01`.
 
 **Fait le 2026-11-18** (commit `def6408`) : tous les signaux ont un GPIO, PCB routé (539 pistes, 246 vias, zones GND), placement du buck refait (FB court), schéma redessiné. Rien n'est fabriqué ni testé.
 
@@ -64,13 +66,13 @@ GPIO attribués aux anciens signaux du MCP : RST écran IO37, TEAM_BTN IO13, LAU
 
 - Batterie traversant le PCB (carte v1).
 - Moteurs pas à pas NEMA 17 pour la propulsion (odométrie sur les pas).
-- Nouvelle carte PAMI, strict nécessaire, pour gagner de la place (en conception, 2026-09-27). **Passée de 4 à 2 couches le 2026-11-17** : plus simple à router, mais moins de place. Journal du 2026-11-18 : refonte totale, 60 × 50 mm (au lieu de 95 × 95), un seul connecteur ToF à l'avant (plus de ToF à 35°), driver RZ7899 ajouté sous un TMC2209 (vitesse seule), module radio retiré, fixation par 3 vis en triangle à valider. Alimentation simplifiée (diodes SS34 D2/D3 à la place des LTC4412 et PMOS AO4407, buck AP63300 conservé).
+- Nouvelle carte PAMI, strict nécessaire, pour gagner de la place (en conception, 2026-09-27). **Passée de 4 à 2 couches le 2026-11-17** : plus simple à router, mais moins de place. Journal du 2026-11-18 : refonte totale, 60 × 50 mm (au lieu de 95 × 95), un seul connecteur ToF à l'avant (plus de ToF à 35°), driver RZ7899 ajouté sous un TMC2209 (vitesse seule), module radio retiré, fixation par 3 vis en triangle à valider. Alimentation simplifiée (diodes SS34 D2/D3 à la place des LTC4412 et PMOS AO4407, buck AP63300 conservé, puis **remplacé le 2027-01-01 par un module du commerce à souder** : moins de composants à acheter et à souder).
 - Luckfox Pico Mini B en coprocesseur pour les calculs lourds (path finding).
 
 ## Points ouverts
 
 Copie du tableau de `docs/journaux/pami/index.md` (c'est lui qui fait foi) :
-câble management ; nouvelle carte PAMI 2 couches (routée) ; supports ToF ; ToF à 35° gênés par un pilier ; support écran +3 mm ; autonomie batterie ; choix de la batterie (courant instantané vs couple NEMA 17, piste : batterie d'appareil photo 7 V USB-C) ; appui sur têtes de vis à valider ; catapulte (ressort chargé à la main, libéré par servo, tir visé ~70° à plus de 40 cm) : premier test le 2026-11-03, portée insuffisante selon les ressorts, encoche de retenue du projectile cassée lors d’un déclenchement manuel (renforcer ou imprimer autrement).
+câble management ; nouvelle carte PAMI 2 couches (routage terminé le 2027-01-01, à fabriquer et tester) ; supports ToF ; ToF à 35° gênés par un pilier ; support écran +3 mm ; autonomie batterie ; choix de la batterie (courant instantané vs couple NEMA 17, piste : batterie d'appareil photo 7 V USB-C) ; appui sur têtes de vis à valider ; catapulte (ressort chargé à la main, libéré par servo, tir visé ~70° à plus de 40 cm) : premier test le 2026-11-03, portée insuffisante selon les ressorts, encoche de retenue du projectile cassée lors d’un déclenchement manuel (renforcer ou imprimer autrement).
 
 ## Historique mécanique (résumé des logs)
 

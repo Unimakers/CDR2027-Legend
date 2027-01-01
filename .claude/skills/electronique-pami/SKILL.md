@@ -5,7 +5,7 @@ description: Cartes électroniques des PAMI (KiCad, ecad/pcb-pami-v1 et ecad/pcb
 
 # Électronique PAMI
 
-Deux cartes. **Ancienne carte (V1)** : `ecad/pcb-pami-v1/`, celle des PAMI actuels, pilotée par le firmware `fw/`. **Nouvelle carte (V2)** : `ecad/pcb-pami-v2/`, en conception. Projet KiCad : `ecad/pcb-pami-v2/pcb-pami.kicad_pro` (schéma `pcb-pami.kicad_sch`, titre « ESP32-S3 PAMI »). Cahier des charges de la nouvelle carte : `ecad/pcb-pami-v2/README.md`. Source de vérité du brochage : le schéma pour la nouvelle carte, `fw/fw-pami-carte-v1/include/pamiboard.h` pour la v1.
+Deux cartes. **Ancienne carte (V1)** : `ecad/pcb-pami-v1/`, celle des PAMI actuels, pilotée par le firmware `fw/`. **Nouvelle carte (V2)** : `ecad/pcb-pami-v2/`, en conception. Projet KiCad : `ecad/pcb-pami-v2/pcb-pami.kicad_pro` (schéma `pcb-pami.kicad_sch`, titre « ESP32-S3 PAMI »). Document de la nouvelle carte (connecteurs, cotes, montage, reste à faire) : `ecad/pcb-pami-v2/README.md`, à tenir à jour avec la carte. Source de vérité du brochage : le schéma pour la nouvelle carte, `fw/fw-pami-carte-v1/include/pamiboard.h` pour la v1.
 
 ## Ne pas lire en entier
 
@@ -40,9 +40,9 @@ Carte 4 couches de 90 × 66 puis 75 × 75 mm (trou central Ø 30 mm), « strict 
 
 ---
 
-# Nouvelle carte (2 couches, en cours)
+# Nouvelle carte (2 couches, routée, pas fabriquée)
 
-Relevé du **2026-11-18** (agent `kicad`, schéma + PCB routé, commit `def6408`). Le firmware `fw/` est encore celui de la v1 et suivra.
+Relevé du 2026-11-18, **revu sur le PCB le 2027-01-01** (commit `1f87e82`, module buck à souder). Le firmware `fw/` est encore celui de la v1 et suivra.
 
 ## Décisions
 
@@ -51,7 +51,7 @@ Relevé du **2026-11-18** (agent `kicad`, schéma + PCB routé, commit `def6408`
 - Sélection 5 V par OU de Schottky (décision 2026-11-10) : D2 SS34 (`VCC_5V_USB`) et D3 SS34 (`VCC_5V_BUCK`) vers `VCC_5V_GLOBAL`, à la place des 2 LTC4412 + AO4407A1/A2. L'USB-C ne sert qu'à programmer sans batterie ; D3 est prévue pour être shuntée. En USB seul, le 5 V tombe vers 4,6 V.
 - Alimentation : LiPo 12 V (20 V max) sur XT30. Choix de la batterie pas tranché.
 
-## Composants (62 références, 62 empreintes, aucun écart schéma/PCB)
+## Composants (55 empreintes)
 
 | Réf | Valeur | Rôle |
 |:--|:--|:--|
@@ -59,7 +59,7 @@ Relevé du **2026-11-18** (agent `kicad`, schéma + PCB routé, commit `def6408`
 | U8 / U9 | TMC2209 SilentStepStick | NEMA B (STEP2/DIR2, J14) / NEMA A (STEP1/DIR1, J22). MS1 et MS2 partagés |
 | U1 | RZ7899 (SOIC-8) | Un driver DC, un seul sens (broches 1 et 3 à GND), entrée IO5 (`M1_IN1`, sans pull-down), moteur sur J12 |
 | U4 | AMS1117-3.3 | 3V3 depuis `VCC_5V_GLOBAL` |
-| U11 | AP63300WU (symbole AP63200WU) | Buck 12 V → 5 V. L1 6,8 µH (empreinte `L_Coilcraft_XAL5030-XXX` ; la XAL5050-682MEC est prévue, la XAL5030 n'existe pas en 6,8 µH), C22 10 µF 50 V, C23/C24 22 µF, R16 27 k / R17 5,1 k (5,04 V). Sortie `VCC_5V_BUCK`. **Placement refait le 2026-11-18** : C22 collé à VIN, SW court et large (1 mm) vers L1.1, BST/C21 serrés, R16/R17 à côté du FB (nœud FB très court), haut de R16 ramené au pad de C23 par une piste 0,2 mm sur F.Cu contournant L1 et C21 par la gauche. Conseil non appliqué : R16 = 28 k (5,19 V) pour que le buck reste prioritaire sur l'USB |
+| U2 | Buck_Module_5V | Module buck 5-30 V → 5 V soudé **sous** la carte (1 = `VCC_12V`, 2 = GND, 3 = `VCC_5V_BUCK`, 4 = GND). Remplace le buck AP63300 (U11, L1, C21 à C24, R16, R17) de la version `3713f43`. Tension d'entrée minimale en charge à mesurer |
 | AO4407A4 | PMOS | Coupure de puissance par le BAU : source `VCC_12V_IN`, drain `VCC_12V`, grille `BAU+` (J9), R13 10 k |
 | D6 | WS2812B | NeoPixel embarqué, DIN via R12 470 Ω depuis GPIO48 |
 | D1 | (valeur vide) | LED témoin sur 3V3 avec R4 330 Ω ; bibliothèque `LED:SFH482` (LED IR) : à vérifier |
@@ -68,20 +68,20 @@ Relevé du **2026-11-18** (agent `kicad`, schéma + PCB routé, commit `def6408`
 | Connecteur | Br. | Fonction |
 |:--|:-:|:--|
 | J1 | 16 | USB-C (USB_P/N sur GPIO20/19, CC1/CC2 avec R2/R3 5,1 k) |
-| J6 | 2 | Batterie XT30 (`VCC_12V_IN`) |
+| J6 | 2 | Batterie XT30U-M : 1 = GND, 2 = `VCC_12V_IN` |
 | J9 | 2 | BAU (`BAU+`, GND) |
 | J12 | 2 | Moteur DC (M1+/M1-) |
 | J14 / J22 | 4 / 4 | NEMA B / NEMA A |
-| J23 / J26 | 3 / 3 | Servo 1 (IO18) / servo 0 (IO8), 5 V |
+| J23 / J26 | 3 / 3 | Servo 0 (IO18) / servo 1 (IO8), 5 V (corrigé le 2027-01-01 d'après le PCB) |
 | J8 | 3 | NeoPixel externe : 5 V, `NEOPIXEL+`, GND. `NEOPIXEL+` est le DOUT de D6 (chaînage) ; la ligne DATA de l'ESP32 n'y va pas |
 | J3 | 8 | Écran SPI : GND, 3V3, SCLK, MOSI, RST, DC, CS, 3V3 |
 | ~~J17~~ | | Radio RFM69 **retirée** du schéma et du PCB (2026-11-18). MISO et IRQ n'ont plus de destination |
 | **J2** | 6 | **ToF unique** : 5 V, GND, SCL1, SDA1, GPIOX (IO11), XSHUT0 (IO4) |
-| MPU1 | 4 | SDA1, SCL1, GND, 5 V |
+| MPU1 | 4 | SDA2, SCL2, GND, 5 V |
 | J5 / J7 | 2 / 2 | Bouton d'équipe (`TEAM_BTN`) / tirette (`LAUNCHPULL`), vers GND |
 | H1, H3, H4 | | 3 trous M3 (H2 absent du schéma et du PCB) |
 
-Pull-ups : R5/R6 4,7 k (SCL1/SDA1, J2), R7/R8 4,7 k (SCL2/SDA2, MPU1 seul). Autres passifs : C4/C6 100 µF (12 V), C11 470 µF (5 V), C5/C7/C9 10 µF, C10/C12/C16/C21 100 nF, C18 100 nF (parasites moteur DC).
+Pull-ups : R5/R6 4,7 k (SCL1/SDA1, J2), R7/R8 4,7 k (SCL2/SDA2, MPU1 seul). Autres passifs : C4/C6 100 µF (12 V), C11 470 µF (5 V), C5/C7/C9 10 µF, C10/C12/C16 100 nF, C18 100 nF (parasites moteur DC).
 
 ## Brochage ESP32 (schéma)
 
@@ -97,7 +97,7 @@ Relevé du 2026-11-18. Les GPIO ont changé par rapport à la v1 : le firmware d
 | VCC_CALC (mesure tension) | 6 | ADC1_CH5, 270 k / 33 k |
 | STEP1 / DIR1 | 15 / 16 | NEMA A (U9) |
 | EN des TMC2209 | 17 | U8.16 et U9.16 |
-| SERVO1 / SERVO0 | 18 / 8 | J23 / J26 |
+| SERVO0 / SERVO1 | 18 / 8 | J23 / J26 |
 | MS1 / MS2 | 9 / 10 | partagés U8 et U9 |
 | STEP2 / DIR2 | 14 / 21 | NEMA B (U8) |
 | TEAM_BTN / LAUNCHPULL | 13 / 47 | J5 / J7 |
@@ -115,13 +115,14 @@ Relevé du 2026-11-18. Les GPIO ont changé par rapport à la v1 : le firmware d
 
 - Schéma complet : alimentation, ESP32 (tous les signaux reliés à un GPIO), USB-C, 2 TMC2209, driver DC, servos, ToF, MPU, écran, NeoPixel, mesure de tension. Aucun écart de net schéma/PCB.
 - **Version précédente, buck intégré** (2026-12-30, commit `3713f43`) : 557 pistes, 278 vias, 0 non connecté au DRC. Reste au DRC : 2 vias GND à 0,19 mm du trou de H3 (min 0,25), trous de 0,2 mm sous l'ESP32 U6 (min 0,3), chevauchements de courtyard. Le détail ci-dessous date du premier routage.
-- **Version actuelle, module buck externe à souder** (2027-01-01) : U2 (`Custom:Buck_Module_5V`, empreinte `Modules:Buck_Module_5V_17x12mm`, trous 1,5 mm) remplace le buck discret (U11, L1, C21 à C24, R16, R17). Placé sous la carte à l'horizontale, centre (39,75 ; 46,55), entrée côté bord gauche, pour laisser 3,1 mm sous l'USB et 2 mm au-dessus de J22 (la version verticale laissait 0,2 mm). AO4407A4, D2, D3, C11, J9, U4, R13 et R14 déplacés ; zones `VCC_12V` et `VCC_5V_BUCK` redessinées. **Routage terminé le 2027-01-01** (0 non connecté, 0 défaut d'isolation) ; pont `VCC_12V` de 1,8 mm sur B.Cu vers U8, car la zone du dessus se resserre à 0,35 mm sous J23/J26. Relecture du 2027-01-01 : vias GND régénérés (147, pas de 1,27 mm), îlots de cuivre supprimés, trous de 0,2 mm de U6 et AO4407A4 passés à 0,3 mm, isolation de la zone 12 V à 0,25 mm (cuivre 12 V ≥ 1,2 mm partout). Polarité et dimensions vérifiées par l'équipe sur un module réel (2027-01-01).
+- **Version actuelle, module buck externe à souder** (2027-01-01, commit `1f87e82`, 538 pistes, 209 vias) : U2 (`Custom:Buck_Module_5V`, empreinte `Modules:Buck_Module_5V_17x12mm`, trous 1,5 mm) remplace le buck discret (U11, L1, C21 à C24, R16, R17). Placé sous la carte à l'horizontale, centre (39,75 ; 46,55), entrée côté bord gauche, pour laisser 3,1 mm sous l'USB et 2 mm au-dessus de J22 (la version verticale laissait 0,2 mm). AO4407A4, D2, D3, C11, J9, U4, R13 et R14 déplacés ; zones `VCC_12V` et `VCC_5V_BUCK` redessinées. **Routage terminé le 2027-01-01** (0 non connecté, 0 défaut d'isolation) ; pont `VCC_12V` de 1,8 mm sur B.Cu vers U8, car la zone du dessus se resserre à 0,35 mm sous J23/J26. Relecture du 2027-01-01 : vias GND régénérés (147, pas de 1,27 mm), îlots de cuivre supprimés, trous de 0,2 mm de U6 et AO4407A4 passés à 0,3 mm, isolation de la zone 12 V à 0,25 mm (cuivre 12 V ≥ 1,2 mm partout). Polarité et dimensions vérifiées par l'équipe sur un module réel (2027-01-01).
 - **Modèles 3D maison** (2026-12-30) : `ecad/pcb-pami-v2/Modules.3dshapes/`, liés aux empreintes de la bibliothèque du projet `Modules.pretty` (déclarée dans `fp-lib-table`, chemins relatifs ; à versionner ensemble) : module buck, XT30U-M (J6), ESP32-S3-WROOM-1U, driver TMC2209 enfiché, condensateurs 8 × 11,5 noirs. Cotes approximatives.
 - **Trous de vis et condensateurs** (2027-01-01) : 3 trous M3, H1 (60 ; 39,5) dans l'axe, H3 (33,85 ; 65,85) et H4 (86,15 ; 65,85) symétriques. C4 et C6 couchés vers la gauche sous les drivers U8/U9, sans bloquer les vis (H3 : vis à tête basse, posée avant C6). C11 reste debout, surélevé de 3,5 mm. J2 (ToF) et MPU1 sont des barrettes femelles. Moteur DC (J12) : N20, vias de 1 mm.
-- **PCB routé** (commit `def6408`) : contour 60 × 50 mm (30,25)-(90,75), coins R3,5 ; 539 pistes (352 F.Cu, 187 B.Cu), 246 vias (186 sur GND), 5 zones (GND F.Cu et B.Cu, VCC_12V, VCC_5V_BUCK, VCC_5V_USB). Seul J1 déborde (normal pour un USB-C).
+- **Premier routage** (commit `def6408`, remplacé) : contour 60 × 50 mm (30,25)-(90,75), coins R3,5 ; 539 pistes (352 F.Cu, 187 B.Cu), 246 vias (186 sur GND), 5 zones (GND F.Cu et B.Cu, VCC_12V, VCC_5V_BUCK, VCC_5V_USB). Seul J1 déborde (normal pour un USB-C).
 - Netclasses : Default 0,2 mm ; 12V 1,8 mm ; 5V 1,1 mm ; 5VUSB 0,6 mm ; 3.3V 0,3 mm ; DC MOTOR 0,7 mm ; NEMA 0,75 mm ; GND 0,6 mm ; signaux 0,2 mm. Règles : cuivre/bord 0,5 mm, via min 0,5 mm, trou min 0,3 mm. Vias posés : 0,6/0,3 mm.
 
 ## Pour une modification
 
 - Les fichiers `~*.lck` sont des verrous KiCad : la carte est peut-être ouverte, ne pas l'écrire.
+- Après une modification : DRC, puis `ecad/pcb-pami-v2/README.md` et ce skill à jour **dans le même travail**. Commit et push : règles de `CLAUDE.md` (aucune mention d'assistant, `git fetch` avant, fichiers ajoutés par leur nom).
 - Toute broche changée sur une carte doit l'être dans le firmware correspondant (`pamiboard.h`, et le skill `firmware-pami` si l'API change).

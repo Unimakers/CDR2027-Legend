@@ -27,11 +27,12 @@ Pour travailler sur une pièce, demander à l'utilisateur, dans cet ordre de pr�
 ### Carte PAMI V2 (`ecad/pcb-pami-v2`)
 
 Relire à jour avec `python .claude/skills/conception-3d/extraire_pcb.py` (sous Windows, prendre le Python qui a Pillow/pip, cf. skill `journaux`).
-État au 2026-11-03 du fichier du dépôt :
-- **90 × 66 mm**, 1,6 mm, déclarée **4 couches** (snapshot du 2026-11-03, avant simplification). Depuis le 2026-11-17 la carte est en **2 couches** : ces cotes sont à relire (cf. `electronique-pami`).
-- 4 trous **M3** (Ø 3,2) à 3,5 mm des bords : entraxe **83 × 59 mm**.
-- Bord gauche (x ≈ 4) : USB-C `J1` (y 13,4), XT30 `J15` (y 26,1). Autres XT30 : `J10` (32,8 ; 36), `J6` (58,5 ; 36).
-- TMC2209 `U9` (12,1 ; 48,2) et `U8` (82,1 ; 48,2) : modules debout, prévoir la hauteur et l'air.
+État au **2027-01-01** (commit `1f87e82`), carte routée, pas fabriquée :
+- **60 × 50 mm**, 1,6 mm, 2 couches, angles R3,5.
+- 3 trous **M3** (Ø 3,2) : H1 (30 ; 14,5), H3 (3,85 ; 40,85), H4 (56,15 ; 40,85). H3-H4 : 52,3 mm. H3 : vis à tête basse.
+- **Dessous** : module buck, environ 17,5 × 12 mm et 4,3 mm d'épaisseur, centre (9,75 ; 21,55). Prévoir des entretoises plus hautes et du vide à cet endroit.
+- Bord gauche : USB-C `J1` (centre y 7,2). XT30 `J6` au centre (28,8 ; 31), enfichage par le dessus.
+- TMC2209 `U9` (11,8 ; 40,85) et `U8` (48,2 ; 40,75), à plat sur barrettes femelles avec radiateur : prévoir la hauteur et l'air. `C11` monte à environ 15 mm.
 - Repère : origine coin haut-gauche, Y vers le bas, face composants vue de dessus.
 - Laisser l'accès aux connecteurs et au câblage (câble management = point ouvert).
 
