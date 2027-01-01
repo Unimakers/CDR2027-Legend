@@ -1,0 +1,511 @@
+(footprint "TMC2209_SilentStepStick"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -5.025 -11.195 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6899b8ed-4916-4012-8f7a-04f7e50c3b07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TMC2209_SilentStepStick"
+		(at 11.05 11.115 180)
+		(layer "F.Fab")
+		(uuid "14171bf1-ecb5-493e-9cba-5083bb640dbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b6b2a84-4606-4e71-86e8-f904ae334c75")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc8568aa-38f4-44e6-8115-1079f4c53138")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MF" "Trinamic Motion Control GmbH"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12361cc7-47f0-401b-beaf-9b08fb7ab846")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description_1" "\nTMC2209 Motor Controller/Driver Power Management Evaluation Board\n"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95757361-a2f4-4b8d-b049-73d3a61e442f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4b6de7b-7555-4939-9775-9cb244972250")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Price" "None"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "691d2f61-bbde-4ffd-88f3-31fdc86215f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Check_prices" "https://www.snapeda.com/parts/TMC2209%20SILENTSTEPSTICK/Trinamic+Motion+Control+GmbH/view-part/?ref=eda"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33fd6de4-e500-450f-b690-133c40204fdf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1661495b-b747-44bf-88e0-1d7cf78100df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "1.20"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8584ee6f-ed14-4645-a74b-1ddd23857df9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SnapEDA_Link" "https://www.snapeda.com/parts/TMC2209%20SILENTSTEPSTICK/Trinamic+Motion+Control+GmbH/view-part/?ref=snap"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f37effe-9db7-490b-8027-f528b2020b61")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MP" "TMC2209 SILENTSTEPSTICK"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cfdcbba4-d19d-4afc-b340-0fa640fb3895")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Trinamic Motion Control GmbH"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d5ba17f7-3eef-421a-8d8d-def13c1ca2e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Availability" "Not in stock"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f98243c6-540b-4f3f-a91e-1bd240d66eb0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SNAPEDA_PN" "TMC2209 SILENTSTEPSTICK"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "177b9b56-3d39-4958-b907-218ee0109123")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "pcb-pami.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.62 -10.16)
+		(end 7.62 -10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ff80aa8d-7b01-48ad-bbf4-2c784a5a965e")
+	)
+	(fp_line
+		(start -7.62 10.16)
+		(end -7.62 -10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "14f6ab92-394e-43ed-8478-9ed625cca9e8")
+	)
+	(fp_line
+		(start 7.62 -10.16)
+		(end 7.62 10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3f3849b9-ca04-4e32-8959-06e99ef061db")
+	)
+	(fp_line
+		(start 7.62 10.16)
+		(end -7.62 10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c260ae28-7881-4117-b997-3c991954c8b9")
+	)
+	(fp_line
+		(start -7.87 -10.41)
+		(end 7.87 -10.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bc16e8d9-b5a5-4585-bc19-ca3c3a7fcb9d")
+	)
+	(fp_line
+		(start -7.87 10.41)
+		(end -7.87 -10.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62846bfc-357f-4c7a-a440-15a9638ab5b0")
+	)
+	(fp_line
+		(start 7.87 -10.41)
+		(end 7.87 10.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "78d19198-9660-4d50-be42-e24b8f685e5d")
+	)
+	(fp_line
+		(start 7.87 10.41)
+		(end -7.87 10.41)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9c7ac9ed-ba7f-49a4-adc7-579929b327a0")
+	)
+	(fp_line
+		(start -7.62 -10.16)
+		(end 7.62 -10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f86f6de9-d638-4768-be5b-5dec8e45e8d5")
+	)
+	(fp_line
+		(start -7.62 10.16)
+		(end -7.62 -10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "56378410-eda2-405f-9ee2-ca7da578527e")
+	)
+	(fp_line
+		(start 7.62 -10.16)
+		(end 7.62 10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ad29b61d-9bc1-4216-9cc9-bb6efd137eb9")
+	)
+	(fp_line
+		(start 7.62 10.16)
+		(end -7.62 10.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aaa8d0c6-267b-4ade-bfcc-55c13efffb62")
+	)
+	(pad "1" thru_hole rect
+		(at -6.35 -8.89)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "3cb6907b-6267-445a-9a43-2d0087748b29")
+	)
+	(pad "2" thru_hole circle
+		(at -6.35 -6.35)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "da34d7b7-3835-4370-968b-e2c42ff18122")
+	)
+	(pad "3" thru_hole circle
+		(at -6.35 -3.81)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "627873bb-c8cb-4efe-9e05-0676c1806d36")
+	)
+	(pad "4" thru_hole circle
+		(at -6.35 -1.27)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "62b1df75-3e0d-4644-bcdf-72ef07151947")
+	)
+	(pad "5" thru_hole circle
+		(at -6.35 1.27)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "1af69bf1-045a-4b70-9679-173a228b40a3")
+	)
+	(pad "6" thru_hole circle
+		(at -6.35 3.81)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "54b57a92-50ba-41e3-a3f9-3b8f423a6e71")
+	)
+	(pad "7" thru_hole circle
+		(at -6.35 6.35)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "954064ac-0f15-40be-84d5-2b276122e87c")
+	)
+	(pad "8" thru_hole circle
+		(at -6.35 8.89)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "1ce72116-273e-4862-b828-b1054de6109c")
+	)
+	(pad "9" thru_hole circle
+		(at 6.35 -8.89)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "02143f88-b759-4984-b304-e7433bcc113c")
+	)
+	(pad "10" thru_hole circle
+		(at 6.35 -6.35)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "e117df89-2e30-4440-b7a6-bccca9658e7e")
+	)
+	(pad "11" thru_hole circle
+		(at 6.35 -3.81)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "416ee1bc-1a52-43c9-8846-0f6311051ed9")
+	)
+	(pad "12" thru_hole circle
+		(at 6.35 -1.27)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "aeb9ee36-19f6-426d-9c3a-34b88e127771")
+	)
+	(pad "13" thru_hole circle
+		(at 6.35 1.27)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "9123c1ac-081d-4c16-b867-73453df06543")
+	)
+	(pad "14" thru_hole circle
+		(at 6.35 3.81)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "cbe66524-8ab7-49aa-a8fc-ce684b22d53a")
+	)
+	(pad "15" thru_hole circle
+		(at 6.35 6.35)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "14a8abc1-23cb-4d4f-be00-d6bef0e37585")
+	)
+	(pad "16" thru_hole circle
+		(at 6.35 8.89)
+		(size 1.508 1.508)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "34918a5c-a44b-4127-bf72-45d0b427dcb0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x08_P2.54mm_Vertical.step"
+		(offset
+			(xyz -6.35 8.89 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x08_P2.54mm_Vertical.step"
+		(offset
+			(xyz 6.35 8.89 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/Modules.3dshapes/TMC2209_SilentStepStick.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
